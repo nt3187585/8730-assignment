@@ -49,3 +49,10 @@ def test_parse_distribution_declaration():
     out = parse_distribution_declarations(rel)
     assert out.iloc[0]["amount_per_unit"] == 0.15417
     assert out.iloc[0]["annualized_per_unit"] == 1.85
+
+
+def test_dim_date_has_unique_keys_and_all_quarters():
+    d = T.build_dim_date("2026-01-01", "2026-12-31")
+    assert d["date_key"].is_unique
+    assert len(d) == 365
+    assert set(d["quarter"]) == {1, 2, 3, 4}
