@@ -1,0 +1,77 @@
+[
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Share Price",
+    "expression": "grel:value.replace(\"$\",\"\").replace(\",\",\"\").trim().toNumber()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column Share Price using expression grel:value.replace(\"$\",\"\").replace(\",\",\"\").trim().toNumber()"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Yield",
+    "expression": "grel:value.replace(\"%\",\"\").trim().toNumber()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column Yield using expression grel:value.replace(\"%\",\"\").trim().toNumber()"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Market Cap",
+    "expression": "grel:if(value.contains(\"Million\"), value.replace(\"$\",\"\").replace(\" Million\",\"\").replace(\",\",\"\").trim().toNumber()/1000, value.replace(\"$\",\"\").replace(\" Billion\",\"\").replace(\",\",\"\").trim().toNumber())",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column Market Cap using expression grel:if(value.contains(\"Million\"), value.replace(\"$\",\"\").replace(\" Million\",\"\").replace(\",\",\"\").trim().toNumber()/1000, value.replace(\"$\",\"\").replace(\" Billion\",\"\").replace(\",\",\"\").trim().toNumber())"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "REIT",
+    "newColumnName": "reit_name",
+    "description": "Rename column REIT to reit_name"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "Symbol (TSX)",
+    "newColumnName": "ticker",
+    "description": "Rename column Symbol (TSX) to ticker"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "Type",
+    "newColumnName": "sector",
+    "description": "Rename column Type to sector"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "Share Price",
+    "newColumnName": "price_cad",
+    "description": "Rename column Share Price to price_cad"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "Market Cap",
+    "newColumnName": "market_cap_bn_cad",
+    "description": "Rename column Market Cap to market_cap_bn_cad"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "Yield",
+    "newColumnName": "yield_pct",
+    "description": "Rename column Yield to yield_pct"
+  }
+]
