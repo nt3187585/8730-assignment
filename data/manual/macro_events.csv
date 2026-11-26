@@ -1,0 +1,6 @@
+event_date,series,value_pct,description,source_url
+2025-10-29,policy_rate,2.25,BoC cuts overnight rate target to 2.25%,https://www.bankofcanada.ca/?p=248690
+2026-09-09,policy_rate,2.25,BoC holds overnight rate target at 2.25%,https://www.bankofcanada.ca/?p=255314
+2026-10-28,policy_rate,2.50,BoC raises overnight rate target 25 bp to 2.50% (first hike since July 2023),https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/
+2026-11-16,goc_10y_yield,3.82,GoC 10-year benchmark yield after softer CPI print,https://tradingeconomics.com/canada/government-bond-yield/news/601615
+2026-12-09,policy_rate,,Next scheduled BoC rate announcement,https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/

@@ -1,0 +1,12 @@
+pandas>=2.2
+numpy>=1.26
+yfinance>=0.2.40
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+SQLAlchemy>=2.0
+PyMySQL>=1.1
+cryptography>=42      # required by PyMySQL for MySQL 8 caching_sha2 auth
+python-dotenv>=1.0
+matplotlib>=3.8
+pytest>=8.0

@@ -1,0 +1,8 @@
+ticker,fiscal_quarter,period_end,ffo_per_unit_diluted,affo_per_unit_diluted,payout_ratio_affo_pct,occupancy_pct,debt_to_aggregate_assets_pct,adj_debt_to_adj_ebitda_x,nav_per_unit_diluted,same_property_noi_growth_pct,source_document,source_url
+SRU.UN,2024Q3,2024-09-30,0.71,0.61,75.2,98.5,43.6,9.8,35.79,,Q3 2025 press release / MD&A (comparative column),https://www.businesswire.com/news/home/20251112802827/en
+SRU.UN,2024Q4,2024-12-31,,,,,43.7,9.6,36.03,,Q3 2025 MD&A (comparative column),https://smartcentres.com/wp-content/uploads/2025/05/Q3-2025-MDA.pdf
+SRU.UN,2025Q3,2025-09-30,0.59,0.48,95.1,98.6,44.4,9.6,35.70,2.6,Q3 2025 press release / MD&A,https://www.businesswire.com/news/home/20251112802827/en
+SRU.UN,2025Q4,2025-12-31,,,,98.6,44.4,9.7,35.93,3.7,Q4 2025 results call / Q3 2026 press release (comparative column),https://www.globenewswire.com/news-release/2026/11/04/3395921/0/en/smartcentres-real-estate-investment-trust-releases-third-quarter-results-for-2026.html
+SRU.UN,2026Q1,2026-03-31,0.54,,,97.6,,,,,Q1 2026 press release,https://www.businesswire.com/news/home/20260506758739/en/
+SRU.UN,2026Q2,2026-06-30,0.58,,,98.1,,9.8,,,Q2 2026 press release / Q3 2026 call,https://www.businesswire.com/news/home/20260806528763/en
+SRU.UN,2026Q3,2026-09-30,0.54,0.47,96.8,98.2,45.1,9.9,35.49,2.5,Q3 2026 press release,https://www.globenewswire.com/news-release/2026/11/04/3395921/0/en/smartcentres-real-estate-investment-trust-releases-third-quarter-results-for-2026.html
