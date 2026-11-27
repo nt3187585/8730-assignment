@@ -37,3 +37,9 @@ FROM fact_price_daily p
 JOIN dim_security s ON s.ticker = p.ticker
 JOIN dim_date d     ON d.date = p.date
 GROUP BY s.ticker, s.role, d.year, d.month;
+CREATE OR REPLACE VIEW vw_sru_distribution_history AS
+SELECT d.ex_date, d.amount_per_unit,
+       SUM(d.amount_per_unit) OVER (ORDER BY d.ex_date
+           ROWS BETWEEN 11 PRECEDING AND CURRENT ROW) AS rolling_12m_distribution
+FROM fact_distribution d
+WHERE d.ticker = 'SRU.UN';
