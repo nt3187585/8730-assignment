@@ -41,3 +41,8 @@ mysql -u reit_user -p reit_analytics < sql/views.sql     # (views only, if neede
 ## SQLite (offline copy)
 `python pipeline.py --offline` creates `data/processed/reit_offline.db` from synthetic data. Open it
 with DB Browser for SQLite to inspect the schema without a MySQL server.
+## Troubleshooting
+* **Power BI says the MySQL connector "requires additional components":** install MySQL Connector/NET **8.0.32** from [downloads.mysql.com](https://downloads.mysql.com/archives/c-net/) (9.x versions are not recognised by Power BI), then restart the PC.
+* **Access denied for user 'reit_user':** the password in `.env` must match the one used in `CREATE USER`.
+* **Tables disappeared:** never run `DROP DATABASE`; to rebuild everything, just run `python pipeline.py` again.
+* **Power BI refresh shows "Waiting for other queries":** wait for the pipeline to finish loading, then click Refresh again.
